@@ -1,0 +1,6 @@
+{
+  "staffRoleId": null,
+  "logChannelId": null,
+  "ticketCategoryId": null,
+  "buyerAlreadyOpenMessage": "❌ لديك تذكرة مفتوحة بالفعل، أغلقها أولاً قبل فتح تذكرة جديدة."
+}
